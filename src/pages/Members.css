@@ -1,0 +1,151 @@
+
+.members-page {
+  min-height: 100vh;
+  background: #080808;
+  color: #f5f0e6;
+  font-family: Arial, sans-serif;
+}
+
+.members-header {
+  height: 75px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #292319;
+}
+
+.members-header h2 {
+  color: #d6ad60;
+  letter-spacing: 2px;
+}
+
+.members-header a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #d6ad60;
+  text-decoration: none;
+}
+
+.members-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 55px 25px;
+}
+
+.members-title {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.members-title svg {
+  color: #d6ad60;
+}
+
+.members-title h1 {
+  color: #d6ad60;
+  margin: 12px 0;
+}
+
+.members-title p {
+  color: #aaa49a;
+}
+
+.members-search {
+  max-width: 600px;
+  margin: 0 auto 40px;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #111;
+  border: 1px solid #393025;
+  border-radius: 9px;
+}
+
+.members-search svg {
+  color: #d6ad60;
+}
+
+.members-search input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 15px;
+}
+
+.members-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.member-card {
+  padding: 30px 20px;
+  text-align: center;
+  background: #111;
+  border: 1px solid #393025;
+  border-radius: 13px;
+  transition: 0.3s;
+}
+
+.member-card:hover {
+  border-color: #d6ad60;
+  transform: translateY(-5px);
+}
+
+.member-avatar {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #d6ad60;
+  color: #080808;
+  border-radius: 50%;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.member-card h3 {
+  margin-bottom: 8px;
+  color: #f5f0e6;
+}
+
+.member-card p,
+.member-card small {
+  display: block;
+  color: #aaa49a;
+  margin: 8px 0;
+}
+
+.member-card span {
+  display: inline-block;
+  padding: 6px 12px;
+  margin: 8px 0;
+  border-radius: 20px;
+  background: #292319;
+  color: #d6ad60;
+  font-size: 12px;
+}
+
+.no-members {
+  text-align: center;
+  color: #aaa49a;
+}
+
+@media (max-width: 700px) {
+  .members-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 450px) {
+  .members-grid {
+    grid-template-columns: 1fr;
+  }
+}
